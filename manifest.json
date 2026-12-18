@@ -1,0 +1,84 @@
+{
+  "project": 5070,
+  "status": "WIP_NOT_GATE_PASS",
+  "submitted_at": "2026-12-18T03:55:42.547987Z",
+  "apology_included": true,
+  "note": "Honest incomplete fallback archive; no 0B0M or final film claim",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2086,
+      "sha256": "83d91030e91f87bc4d71efaed7324d1f6684a7ac115a0860f9d1727e58c06e42"
+    },
+    {
+      "path": "preview/r3_archival/COUNTERFLOW_Gate1_r3_animatic_640x360_24fps.mp4",
+      "bytes": 2340780,
+      "sha256": "cf9eaeac31c46bab21552d3d15dee9965cf51901b73fbd490f55a5db99799510"
+    },
+    {
+      "path": "preview/r3_archival/S01_contact_sheet_3x3.jpg",
+      "bytes": 268828,
+      "sha256": "b1d6ef1eb9dc5ef023657c61553aa2066964163e3db515e04a59b059858bc1be"
+    },
+    {
+      "path": "preview/r3_archival/S02_contact_sheet_3x3.jpg",
+      "bytes": 266480,
+      "sha256": "701d0e2b605ef1ce16c37f189f72bd9772f679ddd4e6a40b960fae52bd71990c"
+    },
+    {
+      "path": "preview/r3_archival/S03_contact_sheet_3x3.jpg",
+      "bytes": 309192,
+      "sha256": "21ca58b1dc6a8ecce5342e3aa62459019071c6965fa43dc70c3e8374eb070812"
+    },
+    {
+      "path": "preview/r3_archival/S04_contact_sheet_3x3.jpg",
+      "bytes": 311219,
+      "sha256": "3cb08e907805839bede78012e9246fd38ef9b713eb2c41798e4775812c9481fb"
+    },
+    {
+      "path": "fix3/candidate_internal/MANIFEST.json",
+      "bytes": 2591,
+      "sha256": "158208fd83ffb66237167b17a520609ee6ac61074494034a7e3255e7a01f8eb8"
+    },
+    {
+      "path": "fix3/samples/probe_wrap/S02_0306_g030.png",
+      "bytes": 236551,
+      "sha256": "6b5a97a7aed67ac610093c00589f22704f3ea3de9e8251a36309f2819ca530c0"
+    },
+    {
+      "path": "fix3/samples/deadline_render/S02_0246.png",
+      "bytes": 227193,
+      "sha256": "de6d39e7ecc4513661a223392677a9f209b5b3352cc08774707d4acf5b274a2b"
+    },
+    {
+      "path": "fix3/samples/deadline_render/S02_0270.png",
+      "bytes": 228212,
+      "sha256": "b432bf6bdb8e74062a16706e1c7bd4e3dcfbe016da32444341a21cbb1575cd36"
+    },
+    {
+      "path": "fix3/samples/deadline_render/S02_0306.png",
+      "bytes": 236706,
+      "sha256": "82fcc987fcf01bcd6aa12bb97727c71230c5866b19dfb304ae043f79de7965ec"
+    },
+    {
+      "path": "reports/GATE1-ART-FRESH.md",
+      "bytes": 32869,
+      "sha256": "5b0ca2ca747a1f149e90e1edf3e3c73d35ae2c5719fae72ba4e98e7134a5a89c"
+    },
+    {
+      "path": "reports/GATE1-VERIFIER-FRESH.md",
+      "bytes": 28454,
+      "sha256": "df0c073d1e6b80400775c894ad97887adcc19c3a6cd3b4c498827df61fcfb8ca"
+    },
+    {
+      "path": "reports/GATE1-ART-DEADLINE-WIP.md",
+      "bytes": 5562,
+      "sha256": "9a94e3a4570e75ad3713a9f2849428f744bef801db6120f6fc50998a975bc520"
+    },
+    {
+      "path": "reports/GATE1-VERIFIER-DEADLINE-WIP.md",
+      "bytes": 4446,
+      "sha256": "4fba23f9c38245fae783b6c36765754c7f600c86d8ea427b611454461df3c65d"
+    }
+  ]
+}
